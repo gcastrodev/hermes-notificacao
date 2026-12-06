@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notificação de Tarefa</title>
+</head>
+<body style="margin: 0; padding: 0; background-color: #f3f4f6; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; color: #1f2937;">
+
+<!-- Wrapper principal -->
+<table role="presentation" style="width: 100%; border-collapse: collapse; border: 0; background-color: #f3f4f6; padding: 40px 15px;">
+    <tr>
+        <td style="text-align: center; padding: 40px 15px;">
+
+            <!-- Container do Card -->
+            <table role="presentation" style="width: 100%; max-width: 600px; margin: 0 auto; border-collapse: collapse; background-color: #ffffff; border-radius: 12px; overflow: hidden; border: 1px solid #e5e7eb; text-align: left;">
+
+                <!-- Barra superior de destaque -->
+                <tr>
+                    <td style="height: 6px; background-color: #2563eb; padding: 0;"></td>
+                </tr>
+
+                <!-- Cabeçalho -->
+                <tr>
+                    <td style="padding: 32px 40px 16px 40px;">
+                            <span style="display: inline-block; background-color: #eff6ff; color: #1d4ed8; font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; padding: 6px 12px; border-radius: 9999px;">
+                                Lembrete de Agenda
+                            </span>
+                        <h1 style="margin: 16px 0 0 0; font-size: 24px; font-weight: 700; color: #111827; line-height: 1.3;">
+                            Você tem uma tarefa agendada para hoje
+                        </h1>
+                    </td>
+                </tr>
+
+                <!-- Corpo da mensagem -->
+                <tr>
+                    <td style="padding: 8px 40px 24px 40px;">
+                        <p style="margin: 0 0 24px 0; font-size: 16px; line-height: 1.6; color: #4b5563;">
+                            Olá! Este é um aviso automático para ajudar você a manter seu cronograma em dia. Confira os detalhes abaixo:
+                        </p>
+
+                        <!-- Box de Detalhes da Tarefa -->
+                        <table role="presentation" style="width: 100%; border-collapse: collapse; background-color: #f8fafc; border-left: 4px solid #2563eb; border-radius: 6px;">
+                            <tr>
+                                <td style="padding: 20px 24px;">
+                                    <!-- Nome da Tarefa -->
+                                    <p style="margin: 0 0 4px 0; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: #64748b;">
+                                        Tarefa
+                                    </p>
+                                    <p style="margin: 0 0 16px 0; font-size: 18px; font-weight: 700; color: #0f172a;" th:text="${nomeTarefa}">
+                                        Nome da Tarefa
+                                    </p>
+
+                                    <!-- Horário -->
+                                    <p style="margin: 0 0 4px 0; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: #64748b;">
+                                        Horário Previsto
+                                    </p>
+                                    <p style="margin: 0 0 16px 0; font-size: 16px; font-weight: 600; color: #dc2626;" th:text="${dataEvento}">
+                                        14:30
+                                    </p>
+
+                                    <!-- Descrição -->
+                                    <p style="margin: 0 0 4px 0; font-size: 12px; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; color: #64748b;">
+                                        Descrição
+                                    </p>
+                                    <p style="margin: 0; font-size: 15px; line-height: 1.5; color: #334155;" th:text="${descricao}">
+                                        Descrição detalhada da tarefa agendada no sistema.
+                                    </p>
+                                </td>
+                            </tr>
+                        </table>
+                    </td>
+                </tr>
+
+                <!-- Divisor -->
+                <tr>
+                    <td style="padding: 0 40px;">
+                        <div style="border-top: 1px solid #e5e7eb; height: 1px; line-height: 1px;"></div>
+                    </td>
+                </tr>
+
+                <!-- Rodapé -->
+                <tr>
+                    <td style="padding: 24px 40px 32px 40px; text-align: center;">
+                        <p style="margin: 0 0 8px 0; font-size: 13px; color: #6b7280;">
+                            Obrigado por usar nosso sistema de gestão de tarefas.
+                        </p>
+                        <p style="margin: 0; font-size: 12px; color: #9ca3af;">
+                            Este é um e-mail automático. Por favor, não responda a esta mensagem.
+                        </p>
+                    </td>
+                </tr>
+
+            </table>
+            <!-- Fim do Container -->
+
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>
